@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#10110f"/>
+  <path d="M0 126h1200M0 252h1200M0 378h1200M0 504h1200M240 0v630M480 0v630M720 0v630M960 0v630" stroke="#2b2d29" stroke-width="1"/>
+  <circle cx="975" cy="315" r="178" fill="none" stroke="#eef35a" stroke-width="2"/>
+  <circle cx="975" cy="315" r="88" fill="#eef35a"/>
+  <text x="72" y="116" fill="#eef35a" font-family="Arial,sans-serif" font-size="26" letter-spacing="8">HU KANG / PRODUCT BUILDER</text>
+  <text x="72" y="304" fill="#f4f1e8" font-family="Arial,sans-serif" font-size="82" font-weight="700">把想法做成</text>
+  <text x="72" y="406" fill="#f4f1e8" font-family="Arial,sans-serif" font-size="82" font-weight="700">可以使用的产品。</text>
+  <text x="76" y="520" fill="#a5a69f" font-family="Arial,sans-serif" font-size="25">AI 产品 · 创作工具 · 内容系统 · 持续学习</text>
+</svg>
