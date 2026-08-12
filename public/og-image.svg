@@ -1,10 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#f6f4ee"/>
-  <path d="M72 0v630M840 0v630" stroke="#d8d4ca" stroke-width="1"/>
-  <rect x="928" y="86" width="104" height="104" fill="none" stroke="#a33b2e" stroke-width="2"/>
-  <text x="954" y="155" fill="#a33b2e" font-family="serif" font-size="44">康</text>
-  <text x="112" y="116" fill="#a33b2e" font-family="Arial,sans-serif" font-size="20" letter-spacing="7">HU KANG / PRODUCT BUILDER</text>
-  <text x="108" y="298" fill="#1c1b19" font-family="serif" font-size="88">把复杂的事，</text>
-  <text x="108" y="414" fill="#1c1b19" font-family="serif" font-size="88">做得简单。</text>
-  <text x="112" y="528" fill="#77736b" font-family="Arial,sans-serif" font-size="22">AI 产品 ／ 创作工具 ／ 内容系统</text>
+  <rect width="1200" height="630" fill="#f5f5f7"/>
+  <text x="600" y="140" text-anchor="middle" fill="#1d1d1f" font-family="Arial,sans-serif" font-size="34" font-weight="600">胡康</text>
+  <text x="600" y="310" text-anchor="middle" fill="#1d1d1f" font-family="Arial,sans-serif" font-size="82" font-weight="700">独立产品设计与开发。</text>
+  <text x="600" y="398" text-anchor="middle" fill="#6e6e73" font-family="Arial,sans-serif" font-size="28">AI 产品 · 创作工具 · 内容系统</text>
+  <text x="600" y="492" text-anchor="middle" fill="#0066cc" font-family="Arial,sans-serif" font-size="23">hukang.catzz.work</text>
 </svg>
