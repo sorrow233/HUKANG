@@ -1,4 +1,4 @@
-import nexmapImage from './assets/nexmap.png';
+import nexmapImage from './assets/project-01.png';
 import flowStudioImage from './assets/flow-studio.png';
 import catzzImage from './assets/catzz.webp';
 
