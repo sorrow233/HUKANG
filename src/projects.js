@@ -1,51 +1,30 @@
-import nexmapImage from './assets/project-01.png';
-import flowStudioImage from './assets/flow-studio.png';
-import catzzImage from './assets/catzz.webp';
+import nexmapImage from './assets/nexmap-board.png';
+import flowStudioImage from './assets/flow-studio-data.png';
+import catzzImage from './assets/catzz.jpg';
 
 export const projects = [
   {
-    id: 'nexmap',
-    number: '01',
     name: 'NexMap',
-    category: 'AI / CANVAS',
-    description: '组织对话、笔记、图片与想法的 AI 无限画布。',
+    type: 'AI 无限画布',
     url: 'https://nexmap.catzz.work',
     image: nexmapImage,
-    imageAlt: 'NexMap 产品标志',
-    imageStyle: 'mark',
+    imageAlt: 'NexMap 无限画布界面',
+    layout: 'nexmap',
   },
   {
-    id: 'flow-studio',
-    number: '02',
     name: 'Flow Studio',
-    category: 'CREATIVE / TOOL',
-    description: '记录灵感、管理计划、复盘创作的个人工作台。',
+    type: '个人创作工作台',
     url: 'https://flowstudio.catzz.work',
     image: flowStudioImage,
-    imageAlt: 'Flow Studio 产品界面',
-    imageStyle: 'screen',
+    imageAlt: 'Flow Studio 数据页面',
+    layout: 'flow',
   },
   {
-    id: 'catzz',
-    number: '03',
     name: 'CATZZ',
-    category: 'ARTIST / ARCHIVE',
-    description: '为画师设计与开发的作品展示网站。',
+    type: '为画师制作的作品网站',
     url: 'https://catzz.work',
     image: catzzImage,
-    imageAlt: 'CATZZ 网站收录的画师作品',
-    imageStyle: 'artwork',
-    credit: 'ARTWORK © RESPECTIVE ARTIST',
-  },
-  {
-    id: 'jimaku',
-    number: '04',
-    name: 'Jimaku',
-    category: 'LANGUAGE / READING',
-    description: '日语字幕与歌词的采集、整理与阅读工具。',
-    url: 'https://github.com/sorrow233/jimaku',
-    image: null,
-    imageAlt: '',
-    imageStyle: 'type',
+    imageAlt: 'CATZZ 画师作品网站首页',
+    layout: 'catzz',
   },
 ];

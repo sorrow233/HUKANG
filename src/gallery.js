@@ -1,56 +1,45 @@
 import { projects } from './projects.js';
 
-function projectMedia(project) {
-  if (project.image) {
-    return `
-      <img class="project__image project__image--${project.imageStyle}" src="${project.image}" alt="${project.imageAlt}" />
-      ${project.credit ? `<small>${project.credit}</small>` : ''}`;
-  }
-
+function projectTile(project) {
   return `
-    <div class="type-visual" aria-hidden="true">
-      <span>字幕</span>
-      <i>じまく</i>
-      <b>JIMAKU</b>
-    </div>`;
-}
-
-function projectSpread(project) {
-  return `
-    <a class="project" id="${project.id}" href="${project.url}" target="_blank" rel="noreferrer" aria-label="打开 ${project.name}">
-      <span class="project__folio project__folio--left">HU KANG / SELECTED WORKS</span>
-      <span class="project__folio project__folio--right">${project.number} / 04</span>
-      <div class="project__media">${projectMedia(project)}</div>
-      <div class="project__copy">
-        <p>${project.category}</p>
-        <h2>${project.name}</h2>
-        <span>${project.description}</span>
-        <em>VIEW PROJECT ↗</em>
+    <a class="project project--${project.layout}" href="${project.url}" target="_blank" rel="noreferrer">
+      <div class="project__media">
+        <img src="${project.image}" alt="${project.imageAlt}" />
+      </div>
+      <div class="project__meta">
+        <div>
+          <h2>${project.name}</h2>
+          <p>${project.type}</p>
+        </div>
+        <span>打开 ↗</span>
       </div>
     </a>`;
 }
 
 export function galleryTemplate() {
   return `
-    <main class="site">
-      <header>
-        <strong>胡康</strong>
-        <span>SELECTED WORKS</span>
-        <span>2026</span>
-      </header>
+    <header class="site-header">
+      <nav>
+        <a class="brand" href="#top">胡康</a>
+        <span>独立产品开发</span>
+        <a href="https://github.com/sorrow233" target="_blank" rel="noreferrer">GitHub ↗</a>
+      </nav>
+    </header>
 
+    <main id="top">
       <section class="intro" aria-labelledby="page-title">
-        <h1 id="page-title">PORTFOLIO</h1>
-        <p>独立产品开发<br />AI、创作工具与内容系统</p>
+        <p>SELECTED PROJECTS / 2026</p>
+        <h1 id="page-title">项目</h1>
+        <span>点击进入项目</span>
       </section>
 
-      <section class="projects" aria-label="项目作品集">
-        ${projects.map(projectSpread).join('')}
+      <section class="project-board" aria-label="项目列表">
+        ${projects.map(projectTile).join('')}
       </section>
+    </main>
 
-      <footer>
-        <span>© 2026 HU KANG</span>
-        <a href="https://github.com/sorrow233" target="_blank" rel="noreferrer">GITHUB ↗</a>
-      </footer>
-    </main>`;
+    <footer>
+      <span>© 2026 胡康</span>
+      <a href="#top">返回顶部 ↑</a>
+    </footer>`;
 }

@@ -1,10 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#d5d5d3"/>
-  <rect x="100" y="64" width="1000" height="502" fill="#fdfdfc"/>
-  <path d="M600 64v502" stroke="#d5d5d2"/>
-  <rect x="146" y="156" width="570" height="318" fill="#ececea"/>
-  <text x="785" y="190" font-family="Arial" font-size="14" letter-spacing="4">SELECTED WORKS</text>
-  <text x="785" y="288" font-family="Arial" font-size="58" font-weight="700">PORTFOLIO</text>
-  <text x="785" y="338" font-family="Arial" font-size="19" fill="#777774">胡康 / 独立产品开发</text>
-  <text x="785" y="420" font-family="Arial" font-size="13" letter-spacing="3">VIEW PROJECTS ↗</text>
+  <rect width="1200" height="630" fill="#f6f6f3"/>
+  <path d="M56 64h1088M56 556h1088" stroke="#d9d9d4"/>
+  <text x="56" y="45" font-family="Arial" font-size="17" font-weight="700">胡康</text>
+  <text x="1144" y="45" text-anchor="end" font-family="Arial" font-size="12">SELECTED PROJECTS / 2026</text>
+  <rect x="56" y="110" width="670" height="390" fill="#e9edf0"/>
+  <rect x="754" y="110" width="390" height="390" fill="#f5eef3"/>
+  <text x="78" y="535" font-family="Arial" font-size="24" font-weight="700">NexMap / Flow Studio / CATZZ</text>
 </svg>
