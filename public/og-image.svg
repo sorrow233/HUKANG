@@ -1,7 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#f5f5f7"/>
-  <text x="600" y="140" text-anchor="middle" fill="#1d1d1f" font-family="Arial,sans-serif" font-size="34" font-weight="600">胡康</text>
-  <text x="600" y="310" text-anchor="middle" fill="#1d1d1f" font-family="Arial,sans-serif" font-size="82" font-weight="700">独立产品设计与开发。</text>
-  <text x="600" y="398" text-anchor="middle" fill="#6e6e73" font-family="Arial,sans-serif" font-size="28">AI 产品 · 创作工具 · 内容系统</text>
-  <text x="600" y="492" text-anchor="middle" fill="#0066cc" font-family="Arial,sans-serif" font-size="23">hukang.catzz.work</text>
+  <rect width="1200" height="630" fill="#d6d6d4"/>
+  <rect x="180" y="90" width="420" height="450" fill="#fdfdfc"/>
+  <rect x="600" y="90" width="420" height="450" fill="#fdfdfc"/>
+  <path d="M600 90v450" stroke="#c5c5c2"/>
+  <text x="390" y="205" text-anchor="middle" font-family="Arial" font-size="18" letter-spacing="7">SELECTED WORKS</text>
+  <text x="390" y="335" text-anchor="middle" font-family="Arial" font-size="68" font-weight="700" letter-spacing="15">PORT</text>
+  <text x="390" y="405" text-anchor="middle" font-family="Arial" font-size="68" font-weight="700" letter-spacing="15">FOLIO</text>
+  <text x="670" y="205" font-family="Arial" font-size="18" letter-spacing="5">PROFILE</text>
+  <text x="670" y="285" font-family="Arial" font-size="44">胡康</text>
+  <text x="670" y="335" font-family="Arial" font-size="20" fill="#777774">独立产品开发</text>
+  <text x="670" y="430" font-family="Arial" font-size="16" letter-spacing="4">NEXMAP / FLOW STUDIO / CATZZ / JIMAKU</text>
 </svg>

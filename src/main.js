@@ -1,4 +1,4 @@
 import './styles.css';
-import { pageTemplate } from './templates.js';
+import { portfolioTemplate } from './spreads.js';
 
-document.querySelector('#app').innerHTML = pageTemplate();
+document.querySelector('#app').innerHTML = portfolioTemplate();
