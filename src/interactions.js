@@ -28,27 +28,7 @@ function setupReveals() {
   revealItems.forEach((item) => observer.observe(item));
 }
 
-function setupProjectDepth() {
-  const visuals = document.querySelectorAll('.project__visual');
-  if (window.matchMedia('(pointer: coarse)').matches) return;
-
-  visuals.forEach((visual) => {
-    visual.addEventListener('pointermove', (event) => {
-      const rect = visual.getBoundingClientRect();
-      const x = (event.clientX - rect.left) / rect.width - 0.5;
-      const y = (event.clientY - rect.top) / rect.height - 0.5;
-      visual.style.setProperty('--tilt-x', `${y * -2.5}deg`);
-      visual.style.setProperty('--tilt-y', `${x * 3.5}deg`);
-    });
-    visual.addEventListener('pointerleave', () => {
-      visual.style.setProperty('--tilt-x', '0deg');
-      visual.style.setProperty('--tilt-y', '0deg');
-    });
-  });
-}
-
 export function setupInteractions() {
   setupHeader();
   setupReveals();
-  setupProjectDepth();
 }
