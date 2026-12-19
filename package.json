@@ -1,6 +1,6 @@
 {
   "name": "hukang-portfolio",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "private": true,
   "type": "module",
   "description": "胡 康（Hu Kang）— 個人開発ポートフォリオ（Flow Studio）",
@@ -9,7 +9,7 @@
     "lint": "eslint . --max-warnings=0",
     "build": "node scripts/generate-seo.js && vite build",
     "check": "npm run lint && npm run build",
-    "deploy": "npm run build && wrangler pages deploy dist --project-name hukang --branch main --commit-dirty=true --commit-message \"${CF_PAGES_COMMIT_MESSAGE:-Rebuild Hu Kang portfolio v3.0.0}\""
+    "deploy": "npm run build && wrangler pages deploy dist --project-name hukang --branch main --commit-dirty=true --commit-message \"${CF_PAGES_COMMIT_MESSAGE:-Rebuild Hu Kang portfolio v$npm_package_version}\""
   },
   "devDependencies": {
     "@eslint/js": "^9.33.0",

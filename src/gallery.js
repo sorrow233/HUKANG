@@ -51,12 +51,12 @@ export function galleryTemplate(lang = 'ja') {
   return `
     <header class="topbar">
       <div class="topbar__inner">
-        <a class="brand" href="#top">${c.name}<span>${c.brandSub}</span></a>
+        <a class="brand" href="#top">${c.name}</a>
         <div class="topbar__actions">
-          <div class="lang-switch" role="group" aria-label="Language">
-            <button type="button" data-lang="ja" aria-pressed="${lang === 'ja'}">日本語</button>
-            <button type="button" data-lang="zh" aria-pressed="${lang === 'zh'}">中文</button>
-          </div>
+          <select class="lang-switch" aria-label="${c.languageLabel}">
+            <option value="ja" lang="ja">日本語</option>
+            <option value="zh" ${lang === 'zh' ? 'selected' : ''}>${c.chineseLabel}</option>
+          </select>
           <a class="nav-link" href="${FLOW_STUDIO_URL}" target="_blank" rel="noreferrer">${c.navOpen}</a>
         </div>
       </div>
