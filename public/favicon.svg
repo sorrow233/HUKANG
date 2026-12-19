@@ -1,7 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="4" fill="#fdfdfc"/>
-  <path d="M10 8h19v48H10zM35 8h19v48H35z" fill="none" stroke="#171717" stroke-width="2"/>
-  <path d="M32 8v48" stroke="#b8b8b5"/>
-  <text x="15" y="37" font-family="Arial" font-size="14" font-weight="700">H</text>
-  <text x="40" y="37" font-family="Arial" font-size="14" font-weight="700">K</text>
+  <rect width="64" height="64" rx="14" fill="#1d1c1a"/>
+  <text x="32" y="40" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.5" fill="#f7f6f2">HK</text>
 </svg>

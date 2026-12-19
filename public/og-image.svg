@@ -1,9 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#f6f6f3"/>
-  <path d="M56 64h1088M56 556h1088" stroke="#d9d9d4"/>
-  <text x="56" y="45" font-family="Arial" font-size="17" font-weight="700">胡康</text>
-  <text x="1144" y="45" text-anchor="end" font-family="Arial" font-size="12">SELECTED PROJECTS / 2026</text>
-  <rect x="56" y="110" width="670" height="390" fill="#e9edf0"/>
-  <rect x="754" y="110" width="390" height="390" fill="#f5eef3"/>
-  <text x="78" y="535" font-family="Arial" font-size="24" font-weight="700">NexMap / Flow Studio / CATZZ</text>
+  <rect width="1200" height="630" fill="#f7f6f2"/>
+  <line x1="72" y1="92" x2="1128" y2="92" stroke="#e2dfd7" stroke-width="1"/>
+  <line x1="72" y1="538" x2="1128" y2="538" stroke="#e2dfd7" stroke-width="1"/>
+  <text x="72" y="72" font-family="'Hiragino Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#1d1c1a">胡 康 / Hu Kang</text>
+  <text x="1128" y="72" text-anchor="end" font-family="'Helvetica Neue', Arial, sans-serif" font-size="13" letter-spacing="1.6" fill="#8b877e">PORTFOLIO · 2026</text>
+  <text x="72" y="290" font-family="'Helvetica Neue', Arial, sans-serif" font-size="84" font-weight="600" letter-spacing="-2.5" fill="#1d1c1a">Flow Studio</text>
+  <text x="72" y="352" font-family="'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="26" fill="#55524b">オフライン優先・クラウド同期対応の軽量ワークスペース</text>
+  <text x="72" y="400" font-family="'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#c4553a">flowstudio.catzz.work/ja</text>
+  <text x="72" y="574" font-family="'Hiragino Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#8b877e">hukang.catzz.work</text>
 </svg>
