@@ -1,11 +1,13 @@
-import { content } from './projects.js';
+import { FLOW_STUDIO_URL, content } from './projects.js';
 
-function renderProjectSection(project) {
-  const shotsHtml = project.shots
+export function galleryTemplate(lang = 'ja') {
+  const c = content[lang] || content.ja;
+
+  const shotsHtml = c.shots
     .map(
       (shot) => `
         <figure class="shot">
-          <a class="shot__frame" href="${project.url}" target="_blank" rel="noreferrer">
+          <a class="shot__frame" href="${FLOW_STUDIO_URL}" target="_blank" rel="noreferrer">
             <img src="${shot.src}" alt="${shot.alt}" loading="eager" />
           </a>
           <figcaption>${shot.caption}</figcaption>
@@ -13,7 +15,7 @@ function renderProjectSection(project) {
     )
     .join('');
 
-  const metricsHtml = project.metrics
+  const metricsHtml = c.metrics
     .map(
       (m) => `
         <div>
@@ -23,7 +25,7 @@ function renderProjectSection(project) {
     )
     .join('');
 
-  const notesHtml = project.notes
+  const notesHtml = c.notes
     .map(
       (n) => `
         <article class="note">
@@ -35,43 +37,6 @@ function renderProjectSection(project) {
         </article>`
     )
     .join('');
-
-  return `
-      <section class="section" id="${project.id}" aria-labelledby="project-${project.id}">
-        <p class="section__label">${project.sectionLabel}</p>
-        <div class="project-head">
-          <div>
-            <h2 id="project-${project.id}">${project.title}</h2>
-            <p class="project-head__desc">${project.desc}</p>
-          </div>
-          <div>
-            <a class="cta" href="${project.url}" target="_blank" rel="noreferrer">${project.ctaLabel}</a>
-            <span class="cta__meta">${project.ctaMeta}</span>
-          </div>
-        </div>
-
-        <div class="gallery">
-          ${shotsHtml}
-        </div>
-
-        <dl class="metrics">
-          ${metricsHtml}
-        </dl>
-
-        <div class="notes">
-          ${notesHtml}
-        </div>
-      </section>`;
-}
-
-export function galleryTemplate(lang = 'ja') {
-  const c = content[lang] || content.ja;
-
-  const navLinksHtml = c.navLinks
-    .map((link) => `<a class="nav-link" href="${link.href}">${link.label}</a>`)
-    .join('');
-
-  const projectsHtml = c.projects.map(renderProjectSection).join('');
 
   const profileHtml = c.profile
     .map(
@@ -88,11 +53,11 @@ export function galleryTemplate(lang = 'ja') {
       <div class="topbar__inner">
         <a class="brand" href="#top">${c.name}<span>${c.brandSub}</span></a>
         <div class="topbar__actions">
-          ${navLinksHtml}
           <div class="lang-switch" role="group" aria-label="Language">
             <button type="button" data-lang="ja" aria-pressed="${lang === 'ja'}">日本語</button>
             <button type="button" data-lang="zh" aria-pressed="${lang === 'zh'}">中文</button>
           </div>
+          <a class="nav-link" href="${FLOW_STUDIO_URL}" target="_blank" rel="noreferrer">${c.navOpen}</a>
         </div>
       </div>
     </header>
@@ -105,7 +70,31 @@ export function galleryTemplate(lang = 'ja') {
         <p class="intro__lead">${c.lead}</p>
       </section>
 
-      ${projectsHtml}
+      <section class="section" aria-labelledby="project-title">
+        <p class="section__label">${c.sectionProject}</p>
+        <div class="project-head">
+          <div>
+            <h2 id="project-title">Flow Studio</h2>
+            <p class="project-head__desc">${c.projectDesc}</p>
+          </div>
+          <div>
+            <a class="cta" href="${FLOW_STUDIO_URL}" target="_blank" rel="noreferrer">${c.ctaLabel}</a>
+            <span class="cta__meta">${c.ctaMeta}</span>
+          </div>
+        </div>
+
+        <div class="gallery">
+          ${shotsHtml}
+        </div>
+
+        <dl class="metrics">
+          ${metricsHtml}
+        </dl>
+
+        <div class="notes">
+          ${notesHtml}
+        </div>
+      </section>
 
       <section class="section" aria-labelledby="stack-title">
         <p class="section__label" id="stack-title">${c.sectionProfile}</p>

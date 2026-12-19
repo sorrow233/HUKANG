@@ -3,10 +3,9 @@
   <line x1="72" y1="92" x2="1128" y2="92" stroke="#e2dfd7" stroke-width="1"/>
   <line x1="72" y1="538" x2="1128" y2="538" stroke="#e2dfd7" stroke-width="1"/>
   <text x="72" y="72" font-family="'Hiragino Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#1d1c1a">胡 康 / Hu Kang</text>
-  <text x="1128" y="72" text-anchor="end" font-family="'Helvetica Neue', Arial, sans-serif" font-size="13" letter-spacing="1.6" fill="#8b877e">SELECTED WORK · 2024 — 2026</text>
-  <text x="72" y="268" font-family="'Helvetica Neue', Arial, sans-serif" font-size="68" font-weight="600" letter-spacing="-2" fill="#1d1c1a">Flow Studio</text>
-  <text x="72" y="314" font-family="'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="22" fill="#55524b">オフライン優先・クラウド同期対応の軽量ワークスペース</text>
-  <text x="72" y="400" font-family="'Helvetica Neue', Arial, sans-serif" font-size="52" font-weight="600" letter-spacing="-1.5" fill="#1d1c1a">Catzz Works</text>
-  <text x="72" y="442" font-family="'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="22" fill="#55524b">イラストレーター向け自動同期アーカイブ（4言語対応・2年継続運用）</text>
-  <text x="72" y="574" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#c4553a">hukang.catzz.work</text>
+  <text x="1128" y="72" text-anchor="end" font-family="'Helvetica Neue', Arial, sans-serif" font-size="13" letter-spacing="1.6" fill="#8b877e">PORTFOLIO · 2026</text>
+  <text x="72" y="290" font-family="'Helvetica Neue', Arial, sans-serif" font-size="84" font-weight="600" letter-spacing="-2.5" fill="#1d1c1a">Flow Studio</text>
+  <text x="72" y="352" font-family="'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="26" fill="#55524b">オフライン優先・クラウド同期対応の軽量ワークスペース</text>
+  <text x="72" y="400" font-family="'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#c4553a">flowstudio.catzz.work/ja</text>
+  <text x="72" y="574" font-family="'Hiragino Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#8b877e">hukang.catzz.work</text>
 </svg>
